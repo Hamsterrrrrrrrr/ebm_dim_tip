@@ -1,0 +1,14 @@
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# outputs (not uploaded)
+data/
+
+# safety net for large / generated files
+*.nc
+*.npz
+*.pt
+*.pth
+*.pdf
